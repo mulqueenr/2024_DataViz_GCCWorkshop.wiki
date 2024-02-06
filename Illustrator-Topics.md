@@ -23,7 +23,7 @@ Figures can also be a column-and-a-half where necessary (120–136 mm).***
 
 
 ***
-<img width="1509" alt="image" src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/assets/11904770/b6de0101-fd48-48b0-9b50-595362b5ee62">
+<img width="1509" alt="image" src="/assets/11904770/b6de0101-fd48-48b0-9b50-595362b5ee62">
 
 
 * Select "New File"
@@ -44,8 +44,7 @@ I generally find it easy to read Fig 1s for single-cell datasets that have the f
 
 First lets block out some space for each panel. Using the rectangle tool on the toolbar, drag out a space for our schematic. Remember this page is roughly to scale with what will be printed.
 
-
-<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/gifs/panel_blocking.mp4"/>
+<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/panel_blocking.gif">
 
 
 ***
