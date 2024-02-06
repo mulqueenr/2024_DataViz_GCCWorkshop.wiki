@@ -33,4 +33,15 @@ Figures can also be a column-and-a-half where necessary (120–136 mm).***
 ***
 
 # Blocking out panels for our first figure.
-In this example, we are making a first figure for a 10X Genomics single-cell multiome data set in breast cancer. We will split this figure into multiple panels, to both orient our readers to our general study design, and then to describe our data. First lets block out some space for each panel.
+In this example, we are making a first figure for a 10X Genomics single-cell multiome data set in breast cancer. We will split this figure into multiple panels, to both orient our readers to our general study design, and then to describe our data. Think about what you have seen in similar studies, which figures were successful in conveying the early findings in the study, which ended up more confusing?
+
+I generally find it easy to read Fig 1s for single-cell datasets that have the following:
+* A schematic of the study design.
+* A table or plot showing the number of cells generated in the study.
+* A plot delineating cell type/state in single-cell data.
+
+First lets block out some space for each panel. Using the rectangle tool on the toolbar, drag out a space for our schematic. Remember this page is roughly to scale with what will be printed.
+
+<img width="1509" alt="image" src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/assets/11904770/b6dbae57-e070-4bbf-91f6-2f51507194d1">
+
+
