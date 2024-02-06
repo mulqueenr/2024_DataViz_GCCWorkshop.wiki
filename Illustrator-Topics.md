@@ -2,7 +2,6 @@
 For this workshop, we'll be following the formatting style guidelines for Nature-family journals. 
 This is detailed [here](https://www.nature.com/nature/for-authors/formatting-guide) and [here.](https://www.nature.com/nature/for-authors/final-submission)
 
-
 ***
 
 ### Some brief guidance for figure preparation:
@@ -46,10 +45,39 @@ First lets block out some space for each panel. Using the rectangle tool on the 
 
 <img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/panel_blocking.gif">
 
-
 ***
 
 # Panel A: Making the cartoon schematic.
+
+## Let's start with a tube! 
+
+
+***
+Drag and drop /Illustrator_PanelA/eppendorf.svg onto our Illustrator document to open the vectorized image.
+Hold up! The measurements on that tube are funky. Lets correct those while learning about the object (V) vs. direct (A) selection tools.
+First let's get familiar with the object and direct selection tools on this vectorized image. With ***object selection (V)*** With ***direct selection (A)*** we can pick a specific point that can be manipulated. 
+
+<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/tube1.gif">
+
+We'll use the direct selection to remove the wrong measurements.
+
+<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/tube2.gif">
+
+Now let's copy and paste the text and move them to roughly the right spots. Then we can manipulate the text to the correct measurements. We can then use the align panel to center them, down the central line.
+
+<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/tube3.gif">
+
+Finally, we can use the object selection (V) on all the text, and then change the color of it from black to blue to match the colors. To do this, we will use the eyedropper tool (I). And finally select everything and group them all together so a single object selection will grab it all. To do this select everything, right click, and select group (or just press CMD+A, CMD+G).
+
+<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/tube4.gif">
+
+***
+
+## Let's make some tissue!
+
+
+Now 
+
 * Image tracing
 * Object vs. Direct selection.
 * Sourcing images from the web or copying them to fit our style.
