@@ -1,6 +1,31 @@
-Using Image trace to vectorize an image.
-Design of panel A experiment design.
-UMAP set up and point recoloring.
-Text reformatting for readability
+# Page setup and guidelines.
+For this workshop, we'll be following the formatting style guidelines for Nature-family journals. This is detailed [here](https://www.nature.com/nature/for-authors/formatting-guide) and [here.](https://www.nature.com/nature/for-authors/final-submission)
 
-Fitting style guides of Nature
+
+***
+
+### Some brief guidance for figure preparation:
+
+* "Lettering in figures (labelling of axes and so on) should be in lower-case type, with the first letter capitalized and no full stop."
+
+* "Layering type directly over shaded or textured areas and using reversed type (white lettering on a coloured background) should be avoided where possible."
+
+*  Line weights and strokes should be set between 0.25 and 1 pt at the final size (lines thinner than 0.25 pt may vanish in print). Do not rasterize or outline these lines if possible.
+
+* We recommend supplying your artwork in the RGB colour spectrum.
+
+* Separate panels in multi-part figures should each be labelled with 8 pt bold, upright (not italic) a, b, c. Maximum text size for all other text should be 7 pt; minimum text size should be 5 pt. 
+
+***For guidance, Nature's standard figure sizes are 89 mm wide (single column) and 183 mm wide (double column). 
+The full depth of a Nature page is 247 mm. 
+Figures can also be a column-and-a-half where necessary (120–136 mm).***
+
+
+***
+<img width="1509" alt="image" src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/assets/11904770/b6de0101-fd48-48b0-9b50-595362b5ee62">
+
+
+* Select "New File"
+* Change measurements to millimeters.
+* Change Width to 183 mm (double column).
+* Change Height to 247 mm (full depth).
