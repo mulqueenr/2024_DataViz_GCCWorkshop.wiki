@@ -1,5 +1,6 @@
 # Page setup and guidelines.
-For this workshop, we'll be following the formatting style guidelines for Nature-family journals. This is detailed [here](https://www.nature.com/nature/for-authors/formatting-guide) and [here.](https://www.nature.com/nature/for-authors/final-submission)
+For this workshop, we'll be following the formatting style guidelines for Nature-family journals. 
+This is detailed [here](https://www.nature.com/nature/for-authors/formatting-guide) and [here.](https://www.nature.com/nature/for-authors/final-submission)
 
 
 ***
@@ -33,17 +34,18 @@ Figures can also be a column-and-a-half where necessary (120–136 mm).***
 ***
 
 # Blocking out panels for our first figure.
-In this example, we are making a first figure for a 10X Genomics single-cell multiome data set in breast cancer. We will split this figure into multiple panels, to both orient our readers to our general study design, and then to describe our data. Think about what you have seen in similar studies, which figures were successful in conveying the early findings in the study, which ended up more confusing?
+In this example, we are making a first figure for a 10X Genomics single-cell multiome data set in breast cancer. We will split this figure into multiple panels to orient our readers to our general study design, and then to describe our data. Think about what you have seen in similar studies, which figures were successful in conveying the early findings in the study, which ended up more confusing?
 
 I generally find it easy to read Fig 1s for single-cell datasets that have the following:
 * A schematic of the study design.
-* A table or plot showing the number of cells generated in the study.
+* A table or plot showing the number of samples/cells generated in the study.
 * A plot delineating cell type/state in single-cell data.
+* A dimensionality reduction to get a sense of how clean the cell type/state delineations are.
 
 First lets block out some space for each panel. Using the rectangle tool on the toolbar, drag out a space for our schematic. Remember this page is roughly to scale with what will be printed.
 
 
-<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/gifs/panel_blocking.gif" width="1509" height="1500"/>
+<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/gifs/panel_blocking.mp4"/>
 
 
 ***
