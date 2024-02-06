@@ -43,9 +43,8 @@ I generally find it easy to read Fig 1s for single-cell datasets that have the f
 First lets block out some space for each panel. Using the rectangle tool on the toolbar, drag out a space for our schematic. Remember this page is roughly to scale with what will be printed.
 
 
-<<<<<<<<>>>>>>>>>>>>
-GIF OF MAKING PANEL BLOCKS
-<<<<<<<<>>>>>>>>>>>>
+<img src="/gifs/panel_blocking.gif" width="250" height="250"/>
+
 
 ***
 
