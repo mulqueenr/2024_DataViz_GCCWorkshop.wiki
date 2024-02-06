@@ -49,5 +49,22 @@ GIF OF MAKING PANEL BLOCKS
 
 ***
 
-# Making the cartoon schematic.
+# Panel A: Making the cartoon schematic.
+* Image tracing
+* Object vs. Direct selection.
+* Sourcing images from the web or copying them to fit our style.
+* Grouping elements for easier manipulation.
+* Clear language in our schematic.
 
+# Panel B: Fitting in a UMAP and making a key.
+* Cleaning PDF input.
+* Resizing vectorized data while maintaining integrity.
+* Coloring points to fit our color scheme.
+* Sampling with the eye dropper tool to make a key.
+
+# Panel C: Heatmap/Clustered Dot Plot.
+* Cleaning up another PDF.
+* Resizing the font for legibility.
+* Maintaining the color ramp and sizing key. 
+
+# Panel D: Genome Coverage Plot.
