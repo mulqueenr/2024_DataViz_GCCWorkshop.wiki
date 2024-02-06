@@ -29,3 +29,8 @@ Figures can also be a column-and-a-half where necessary (120–136 mm).***
 * Change measurements to millimeters.
 * Change Width to 183 mm (double column).
 * Change Height to 247 mm (full depth).
+
+***
+
+# Blocking out panels for our first figure.
+In this example, we are making a first figure for a 10X Genomics single-cell multiome data set in breast cancer. We will split this figure into multiple panels, to both orient our readers to our general study design, and then to describe our data. First lets block out some space for each panel.
