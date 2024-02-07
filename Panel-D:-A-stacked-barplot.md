@@ -22,5 +22,4 @@ Final let's do some final tweaking, and replace the text on the top of the sampl
 <img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/paneld_wip.png">
 
  
-
- 
+We will use the key to later recolor the celltypes to be consistent with the rest of the figure.
