@@ -19,6 +19,14 @@ Now let's do the same for the x-axis. Since our text doesn't quite fit, lets add
 
 Final let's do some final tweaking, and replace the text on the top of the samples detailing the molecular characteristics with a simplified table.
 
+<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/paneld_boxes.gif">
+
+And lets recolor the boxes such that + is red and - is black. This can be detailed in a key next to the panel, or we can just say so in the figure caption (either way fits with Nature's guidelines).
+
+<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/paneld_box_coloring.gif">
+
+
+Final result (for now!)
 <img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/paneld_wip.png">
 
  
