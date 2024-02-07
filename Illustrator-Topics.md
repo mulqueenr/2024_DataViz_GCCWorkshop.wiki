@@ -46,3 +46,8 @@ First lets block out some space for each panel. Using the rectangle tool on the 
 <img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/panel_blocking.gif">
 
 ***
+
+Now that we have our general layout, lets group each panel into its own layer. This will help keep things organized and making clicking around easier.
+
+<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/panel_layers.gif">
+
