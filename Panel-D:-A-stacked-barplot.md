@@ -8,6 +8,8 @@ Drag and drop /Illustrator_PanelD/hbca_barplot_qc_celltype_perc.pdf into our Fig
 
 Let's exclude the cell type key from our framing for now. There are a few problems we have to address. Some of the text is overlapping, squashed, and text must be at least 5pt as per the guidelines. Next we will deal with these. Using *direct selection (A)* we can first remove the clipping mask around the imported PDF figure.
 
+## Changing the text sizing.
+
 Make that text bigger, rename the y axis, and unsquash it!
 
 <img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/paneld_textediting_xaxis.gif">
@@ -16,6 +18,7 @@ Now let's do the same for the x-axis. Since our text doesn't quite fit, lets add
 
 <img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/paneld_textediting_yaxis.gif">
 
+## Making a quick subpanel for molecular type.
 
 Final let's do some final tweaking, and replace the text on the top of the samples detailing the molecular characteristics with a simplified table.
 
