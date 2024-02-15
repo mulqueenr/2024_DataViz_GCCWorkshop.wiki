@@ -13,6 +13,10 @@ This will include:
 * Recoloring panels
 * And more!
 
+In the end we will end up with a figure like this:
+
+<img src="https://github.com/mulqueenr/2024_DataViz_GCCWorkshop/blob/main/gifs/final_figure.png">
+
 ## Blender
 In the second part of our workshop, we'll go through the 3D animation software [Blender](!www.blender.org). We will go through a quick example of how to make a 3D UMAP using an example data set.
 
